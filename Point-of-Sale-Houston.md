@@ -1,0 +1,3 @@
+We provide point-of-sale software systems for restaurants, salons, spas, and all retailers and wholesalers to help them manage sales and 
+inventory more efficiently. Our area of expertise is in offering the newest technologies to reduce and organize your burden. As opposed to manually 
+inputting data, our [Point of Sale Houston]( https://shipdone.com/) solutions can help you manage your business more successfully. We also follow up periodically to ensure that everything is running smoothly and that your company is successfully adapting. We remotely administer your system at no cost to you and offer 24/7 technical support for any adjustments required, such as a menu or inventory changes. Our program helps with error reduction, daily sales tracking, and theft prevention. 
